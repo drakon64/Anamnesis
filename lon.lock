@@ -7,9 +7,9 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixpkgs-unstable",
-      "revision": "b6c8664de9b6cc07fe5666a29f91884ba81197c4",
-      "url": "https://github.com/NixOS/nixpkgs/archive/b6c8664de9b6cc07fe5666a29f91884ba81197c4.tar.gz",
-      "hash": "sha256-641r7xrlSOHYoktL9/aArPIYNgZJ9eM5URzSEOtPJDY="
+      "revision": "1e69be93f90631933f1b6cb823bc985c152d2575",
+      "url": "https://github.com/NixOS/nixpkgs/archive/1e69be93f90631933f1b6cb823bc985c152d2575.tar.gz",
+      "hash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A="
     }
   }
 }
